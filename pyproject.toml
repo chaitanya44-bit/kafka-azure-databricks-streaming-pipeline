@@ -1,0 +1,20 @@
+[project]
+name = "kafka-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Chaitanya", email = "chaitanyatupe22@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "confluent-kafka>=2.16.2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+kafka-project = "kafka_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
